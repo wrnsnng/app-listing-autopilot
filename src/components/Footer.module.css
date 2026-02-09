@@ -1,0 +1,23 @@
+.footer {
+  padding: 24px;
+  text-align: center;
+  border-top: 1px solid var(--border-primary);
+  color: var(--text-tertiary);
+  font-size: 13px;
+  margin-top: auto;
+}
+
+.footer a {
+  color: var(--text-secondary);
+  font-weight: 500;
+  transition: color var(--transition-fast);
+}
+
+.footer a:hover {
+  color: var(--accent);
+}
+
+.divider {
+  margin: 0 8px;
+  opacity: 0.5;
+}

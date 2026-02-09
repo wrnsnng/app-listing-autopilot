@@ -1,0 +1,70 @@
+.container {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 20px 24px;
+  background: var(--bg-secondary);
+  border-bottom: 1px solid var(--border-secondary);
+}
+
+.step {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  border-radius: var(--radius-md);
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text-tertiary);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  user-select: none;
+}
+
+.step:hover {
+  color: var(--text-secondary);
+  background: var(--bg-hover);
+}
+
+.active {
+  color: var(--accent);
+  background: var(--accent-light);
+}
+
+.active:hover {
+  color: var(--accent);
+  background: var(--accent-light);
+}
+
+.completed {
+  color: var(--success);
+}
+
+.number {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+  font-weight: 700;
+  border: 1.5px solid currentColor;
+}
+
+.active .number {
+  background: var(--accent);
+  color: white;
+  border-color: var(--accent);
+}
+
+.completed .number {
+  background: var(--success);
+  color: white;
+  border-color: var(--success);
+}
+
+.chevron {
+  color: var(--border-primary);
+  flex-shrink: 0;
+}

@@ -1,0 +1,73 @@
+import type { DeviceFrame } from '../types';
+
+export const DEVICE_FRAMES: DeviceFrame[] = [
+  {
+    id: 'iphone-16-pro',
+    name: 'iPhone 16 Pro',
+    width: 393,
+    height: 852,
+    screenX: 12,
+    screenY: 12,
+    screenWidth: 369,
+    screenHeight: 828,
+    borderRadius: 50,
+    notchType: 'dynamic-island',
+    platform: 'ios',
+  },
+  {
+    id: 'iphone-16',
+    name: 'iPhone 16',
+    width: 393,
+    height: 852,
+    screenX: 12,
+    screenY: 12,
+    screenWidth: 369,
+    screenHeight: 828,
+    borderRadius: 50,
+    notchType: 'dynamic-island',
+    platform: 'ios',
+  },
+  {
+    id: 'ipad-pro',
+    name: 'iPad Pro 12.9"',
+    width: 1024,
+    height: 1366,
+    screenX: 18,
+    screenY: 18,
+    screenWidth: 988,
+    screenHeight: 1330,
+    borderRadius: 24,
+    notchType: 'none',
+    platform: 'ios',
+  },
+  {
+    id: 'pixel-9',
+    name: 'Pixel 9',
+    width: 412,
+    height: 923,
+    screenX: 12,
+    screenY: 12,
+    screenWidth: 388,
+    screenHeight: 899,
+    borderRadius: 42,
+    notchType: 'punch-hole',
+    platform: 'android',
+  },
+  {
+    id: 'galaxy-s24',
+    name: 'Galaxy S24',
+    width: 412,
+    height: 915,
+    screenX: 10,
+    screenY: 10,
+    screenWidth: 392,
+    screenHeight: 895,
+    borderRadius: 38,
+    notchType: 'punch-hole',
+    platform: 'android',
+  },
+];
+
+export function getDevice(id: string): DeviceFrame {
+  return DEVICE_FRAMES.find(d => d.id === id) || DEVICE_FRAMES[0];
+}
